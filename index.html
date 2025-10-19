@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>Taller TypeScript 1 — Series</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css"
+    />
+  </head>
+  <body>
+    <div class="bg-primary text-white py-3 mb-4">
+      <div class="container">
+        <div class="d-flex align-items-center">
+          <img src="./assets/dYmlscab_400x400.jpg" alt="TV logo" width="40" height="40" class="mr-3"/>
+          <h1 class="mb-0">TV Series</h1>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="row">
+        <div class="col-12 col-md-6">
+          <table class="table mb-3">
+            <thead class="thead-light">
+              <tr>
+                <th scope="col">#</th>
+                <th scope="col">Name</th>
+                <th scope="col">Channel</th>
+                <th scope="col">Seasons</th>
+              </tr>
+            </thead>
+            <tbody id="series-tbody"></tbody>
+          </table>
+
+          <p id="avg-container" class="font-weight-bold"></p>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./dist/main.js"></script>
+  </body>
+</html>

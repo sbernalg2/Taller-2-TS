@@ -1,0 +1,17 @@
+{
+  "name": "taller-typescript-1-series",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc -p .",
+    "watch": "tsc -w",
+    "start": "npm run build && lite-server"
+  },
+  "devDependencies": {
+    "lite-server": "^2.6.1",
+    "typescript": "^5.6.3"
+  },
+  "lite-server": {
+    "server": { "baseDir": "." }
+  }
+}
